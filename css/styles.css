@@ -207,21 +207,10 @@ img, svg { display: block; }
 .hero-bg {
   position: absolute;
   inset: 0;
-  background:
-    radial-gradient(ellipse 320px 260px at 32% 62%, rgba(228, 130, 20, 0.75) 0%, transparent 65%),
-    radial-gradient(ellipse 600px 400px at 32% 62%, rgba(180, 80, 10, 0.3) 0%, transparent 70%),
-    linear-gradient(
-      180deg,
-      #1a2440 0%,
-      #243060 14%,
-      #362a18 36%,
-      #7a4c18 50%,
-      #c07816 54%,
-      #8a5218 58%,
-      #5c3818 68%,
-      #3c2410 82%,
-      #1a1008 100%
-    );
+  background-image: url('../images/hero-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-color: #1a2440; /* fallback until image loads */
 }
 
 /* Silhouette layers */
@@ -444,10 +433,12 @@ img, svg { display: block; }
   text-transform: uppercase;
   margin-top: 2px;
 }
-.tee-svg {
+.product-photo {
   width: 100%;
-  max-width: 270px;
-  filter: drop-shadow(0 8px 20px rgba(0,0,0,0.18));
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 4px;
 }
 
 /* ── Products Section ── */
@@ -507,25 +498,10 @@ img, svg { display: block; }
 .product-tile:hover .tile-img { transform: scale(1.04); }
 
 /* Placeholder product images using gradients */
-.ti-1 {
-  background:
-    radial-gradient(ellipse 120px 100px at 50% 65%, rgba(220, 120, 20, 0.7) 0%, transparent 65%),
-    linear-gradient(160deg, #2d3a50 0%, #4a3820 40%, #c07010 60%, #5a3010 100%);
-}
-.ti-2 {
-  background:
-    radial-gradient(ellipse at 60% 40%, rgba(80,120,160,0.5) 0%, transparent 60%),
-    linear-gradient(140deg, #1a2535 0%, #2d4060 50%, #1a3050 100%);
-}
-.ti-3 {
-  background:
-    linear-gradient(135deg, #3d2818 0%, #6b4828 40%, #8b6040 70%, #5c3818 100%);
-}
-.ti-4 {
-  background:
-    radial-gradient(ellipse at 40% 70%, rgba(80, 140, 80, 0.4) 0%, transparent 60%),
-    linear-gradient(150deg, #1a2818 0%, #2d4028 50%, #3d5035 100%);
-}
+.ti-1 { background-image: url('../images/tee.jpg');    background-color: #4a3820; }
+.ti-2 { background-image: url('../images/hoodie.jpg'); background-color: #1a2535; }
+.ti-3 { background-image: url('../images/cap.jpg');    background-color: #3d2818; }
+.ti-4 { background-image: url('../images/shorts.jpg'); background-color: #1a2818; }
 
 .badge-new, .badge-soon {
   position: absolute;
@@ -638,9 +614,10 @@ img, svg { display: block; }
   width: 100%;
   padding-top: 125%;
   border-radius: 14px;
-  background:
-    radial-gradient(ellipse 200px 160px at 50% 60%, rgba(210, 110, 15, 0.65) 0%, transparent 60%),
-    linear-gradient(170deg, #1a2440 0%, #2d3d60 20%, #5a3d1a 50%, #8a5818 65%, #3d2210 100%);
+  background-image: url('../images/story.jpg');
+  background-size: cover;
+  background-position: center;
+  background-color: #1a2440; /* fallback */
   box-shadow: 0 24px 64px rgba(0,0,0,0.3);
 }
 .story-img-tag {
